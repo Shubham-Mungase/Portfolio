@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="stylemain.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+<body>
+    <header>
+        <div class="logo">Shubham</div>
+        <div class="menu">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="portfollio-navbar.html" class="hover-expand">HOME</a></li>
+                <li><a href="portfolio-about.html" class="hover-expand">ABOUT</a></li>
+                <li><a href="portfolio-skill.html" class="hover-expand">SKILLS</a></li>
+                <li><a href="portfolio-main.html" class="hover-expand">PORTFOLIO</a></li>
+                <li><a href="portfolio-contactus.html" class="hover-expand">CONTACT</a></li>
+                </ul>
+        </nav>
+    </header>
+
+    
+<!--before heading-->
+<div class="about-heading" >
+    <h1>Portfolio</h1>
+    <a href="portfollio-navbar.html" class="about-heading-link">Home &nbsp;</a><span>&nbsp; &rarr;</span>
+    <a href="portfolio-about.html" class="about-heading-link"> &nbsp;&nbsp;Portfolio</a>
+</div>
+<!-- after heading -->
+<div>
+    <br><br><br><br>
+    <h1 class="heading">Our Latest Featured Projects
+       </h1>
+    <p class="heading-caption">" Who are in extremely love with eco friendly system."</p>
+</div>
+<!-- videos -->
+
+<div class="display-video">
+<div >
+    <video src="./all-images/the_fotoframer.mp4" class="video-card" controls>Hello</video>
+</div>
+<div >
+    <video src="./all-images/java-swing-pro-emp.mp4" class="video-card" controls>Hello</video>
+</div>
+</div>
+
+
+<button onclick="scrollToTop()" class="scroll-top">
+    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#5985E1"><path d="M440-160v-487L216-423l-56-57 320-320 320 320-56 57-224-224v487h-80Z"/></svg>
+</button>
+<div class="footer-part">
+    <footer>
+        <div class="footer-heading-div">
+            <h1 class="footer-heading">Java_Fullstack_Developer</h1>
+           <h3  class="footer-heading">"Thank you for exploring my work! Let's create something amazing together."</h3>
+        </div>
+        <div class="footer-img">
+            <a href="https://linkedin.com/in/shubham-mungase-b635222a5/" target="_blank"><img src="./all-images/linkedin.png" alt=""></a>
+            <a href="https://github.com/Shubham-Mungase/" target="_blank"><img src="./all-images/github.png" alt="" ></a>
+            <a href="https://www.instagram.com/shubham.000.777/" target="_blank"><img src="./all-images/instagram.png" alt=""></a>
+            <a href="https://wa.me/7499028133" target="_blank"><img src="./all-images/logo.png" alt=""></a>
+        </div>
+       
+    </footer>
+</div>
+
+<script>
+    menu=document.querySelector(".menu");
+    menu.onclick=function()
+    {
+        navBar=document.querySelector(".nav-bar");
+        navBar.classList.toggle("active");
+    } 
+    function scrollToTop()
+    {
+        window.scrollTo(0,0);
+    }
+
+</script>
+</body>
+</html>
